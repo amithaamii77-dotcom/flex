@@ -1,0 +1,108 @@
+<html>
+    <head>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <title>microsoft</title>
+        <style>
+
+            .box{
+                border: 1px solid black;
+                border-radius: 30px;
+                background-color: aliceblue;
+                padding: 20px;
+                width:90%;
+                margin-left: 50px;
+                text-align: center;
+               
+                padding-top: 50px;
+
+            }
+            img {
+                border: 1px solid aliceblue;
+                border-radius: 200px;
+                margin-top:30px;
+                width: 200px;
+                height: 200px;
+            }
+            .part1{
+                background-color: white;
+                border-radius: 20px;
+                width: 400px;
+                height: 500px;
+                text-align: center;
+                padding-top: 50px;
+                position: relative; 
+                box-shadow: 3px 3px 5px black;  /* so ul can be positioned inside */
+            }  
+            #full {
+                display: flex;
+                gap: 20px;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                padding-bottom: 20px;
+                margin-top: 100px;
+                
+            }
+            ul {
+                display: flex;
+                flex-direction: column;   /* vertical layout */
+                gap: 10px;
+                padding: 0;
+                margin: 0;
+                position: absolute;
+                top: 10px;
+                right: 10px;  /* stick to top-right corner */
+            }
+            ul li {
+                border: 2px solid;
+                border-radius: 5px;
+                background-color: rgb(144, 144, 237);
+                color: white;
+                list-style: none;
+                height: 30px;
+                width: 80px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 14px;
+            }
+        </style>
+    </head>
+    <body style="background-color: whitesmoke;">
+        <div class="box">
+            <h1>Meet Our Team</h1>
+        <div id="full">
+            <div class="part1">
+                <ul>
+                    <li><i class="fa-regular fa-star"></i> Lead</li>
+                    <li><i class="fa-brands fa-nfc-directional"></i> Connect</li>
+                </ul>
+                <img src="Photo1.jpg">
+                <h3>Jane Doe</h3>
+                <p>Project Manager</p>
+                <p>Coordinates the team and ensures timely delivery</p>
+            </div>
+            <div class="part1">
+                <ul>
+                    <li><i class="fa-regular fa-star"></i> Lead</li>
+                    <li><i class="fa-brands fa-nfc-directional"></i> Connect</li>
+                </ul>
+                <img src="Photo2.jpg">
+                <h3>John Smith</h3>
+                <p>UI/UX Designer</p>
+                <p>Design intuitive user experience and clean interface.</p>
+            </div>
+            <div class="part1">
+                <ul>
+                    <li><i class="fa-regular fa-star"></i> Lead</li>
+                    <li><i class="fa-brands fa-nfc-directional"></i> Connect</li>
+                </ul>
+                <img src="Photo3.jpg">
+                <h3>Alice Brown</h3>
+                <p>Frontend Developer</p>
+                <p>Build accessible and fast frontend Application</p>
+            </div>
+        </div>
+        </div>
+    </body>
+</html>
